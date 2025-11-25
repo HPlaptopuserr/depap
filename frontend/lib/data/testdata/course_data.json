@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "title": "Flutter for Beginners",
+    "teacher_id": 1,
+    "description": "Learn Flutter from scratch with hands-on examples.",
+    "thumbnail": "assets/images/online-courses.jpeg",
+    "groups": [
+      {
+        "id": 1,
+        "title": "Introduction",
+        "parts": [
+          { "id": 1, "title": "Welcome to Flutter", "duration": "04:12", "video_url": "https://example.com/videos/flutter_intro.mp4" },
+          { "id": 2, "title": "Setup Environment", "duration": "06:33", "video_url": "https://example.com/videos/flutter_setup.mp4" },
+          { "id": 3, "title": "Your First App", "duration": "08:01", "video_url": "https://example.com/videos/first_app.mp4" }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Widgets 101",
+        "parts": [
+          { "id": 1, "title": "Stateless Widget", "duration": "05:42", "video_url": "https://example.com/videos/stateless.mp4" },
+          { "id": 2, "title": "Stateful Widget", "duration": "07:11", "video_url": "https://example.com/videos/stateful.mp4" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Advanced Dart Programming",
+    "teacher_id": 4,
+    "description": "Master Dart language features for professional Flutter development.",
+    "thumbnail": "https://domyonlinecourse.org/wp-content/uploads/2023/06/online-courses.jpeg",
+    "groups": [
+      {
+        "id": 1,
+        "title": "Core Concepts",
+        "parts": [
+          { "id": 1, "title": "Data Types Deep Dive", "duration": "06:01", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" },
+          { "id": 2, "title": "Functions & Closures", "duration": "08:19", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Asynchronous Dart",
+        "parts": [
+          { "id": 1, "title": "Future & Async", "duration": "09:12", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" },
+          { "id": 2, "title": "Streams in Depth", "duration": "07:55", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Firebase Integration in Flutter",
+    "teacher_id": 6,
+    "description": "Integrate Firebase Auth, Firestore and Storage in Flutter apps.",
+    "thumbnail": "https://example.com/thumbnails/firebase_flutter.jpg",
+    "groups": [
+      {
+        "id": 1,
+        "title": "Authentication",
+        "parts": [
+          { "id": 1, "title": "Sign In & Sign Up", "duration": "06:23", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" },
+          { "id": 2, "title": "Google Sign-In", "duration": "05:17", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Database",
+        "parts": [
+          { "id": 1, "title": "Firestore Basics", "duration": "08:12", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" },
+          { "id": 2, "title": "Realtime Sync", "duration": "09:10", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "UI Design Principles for Mobile Apps",
+    "teacher_id": 10,
+    "description": "Learn to design beautiful and intuitive user interfaces for Flutter apps.",
+    "thumbnail": "https://example.com/thumbnails/ui_design.jpg",
+    "groups": [
+      {
+        "id": 1,
+        "title": "Design Basics",
+        "parts": [
+          { "id": 1, "title": "Color Theory", "duration": "05:32", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" },
+          { "id": 2, "title": "Typography", "duration": "04:50", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Flutter UI",
+        "parts": [
+          { "id": 1, "title": "Layouts", "duration": "06:20", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" },
+          { "id": 2, "title": "Material Widgets", "duration": "07:15", "video_url": "https://www.youtube.com/watch?v=AT9JoIv2kss&list=RDAT9JoIv2kss&start_radio=1" }
+        ]
+      }
+    ]
+  }
+]
